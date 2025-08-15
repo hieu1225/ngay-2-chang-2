@@ -1,0 +1,10 @@
+MovieApp/
+├── database/
+│   └── db_manager.py       # Chứa mọi thứ liên quan đến PostgreSQL
+├── ui/
+│   ├── main_window_ui.py   # Giao diện cửa sổ chính
+│   └── movie_dialog_ui.py  # Giao diện hộp thoại Thêm/Sửa phim   
+├── logic/
+│   └── app_controller.py   # "Bộ não" của ứng dụng, kết nối UI và DB
+├── main.py                 # File để chạy ứng dụng
+└── abc.txt        # Các thư viện cần thiết
